@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-beige: #fdfbf7;
+  --color-brand-accent: #5a5a40; /* Muted olive/sage */
+  --color-brand-text: #1a1a1a;
+  --color-brand-muted: #8e9299;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-beige text-brand-text font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+.section-padding {
+  @apply py-16 px-6 md:py-24 md:px-12;
+}
+
+.btn-whatsapp {
+  @apply bg-[#25D366] text-white font-semibold py-4 px-8 rounded-full shadow-lg hover:bg-[#20ba5a] transition-all duration-300 flex items-center justify-center gap-2 text-center;
+}
+
+.card-premium {
+  @apply bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow duration-300;
+}
